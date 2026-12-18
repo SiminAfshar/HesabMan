@@ -1,0 +1,39 @@
+# React
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local configuration
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.json
+secrets.json
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+*.bacpac
+
+# Certificates and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Backups
+HesabMan-Backups/
+*.zip
+
+# Logs
+*.log
